@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "headless-sway",
+  "version": "0.1.0",
+  "description": "Run Linux apps in a dedicated virtual Sway desktop. List and focus windows, take screenshots, click, and type through local MCP.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Headless Sway",
+        "shortDescription": "A virtual Linux workspace",
+        "longDescription": "Run Linux apps in a dedicated virtual Sway desktop. List and focus windows, take screenshots, click, and type through local MCP.",
+        "category": "Developer Tools",
+        "defaultPrompt": "Open the Headless Sway demo and verify a button click with before and after screenshots.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

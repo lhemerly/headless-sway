@@ -1,0 +1,19 @@
+{
+  "name": "headless-sway-local",
+  "interface": {
+    "displayName": "Headless Sway Local"
+  },
+  "plugins": [
+    {
+      "name": "headless-sway",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}
